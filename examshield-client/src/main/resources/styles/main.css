@@ -1,0 +1,349 @@
+/* ExamShield 客户端样式表 - 现代UI设计 */
+
+/* ========== 全局样式 ========== */
+.root {
+    -fx-font-family: "Microsoft YaHei", "SimHei", "Segoe UI", Arial;
+    -fx-font-size: 14px;
+    -fx-background-color: #f0f2f5;
+}
+
+/* ========== 登录/注册视图 ========== */
+.login-view {
+    -fx-background-color: linear-gradient(to bottom right, #4facfe, #00f2fe);
+}
+
+.login-box {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 20, 0, 0, 8);
+    -fx-padding: 35 40;
+}
+
+.login-title {
+    -fx-text-fill: #1a1a2e;
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+}
+
+.login-subtitle {
+    -fx-text-fill: #667eea;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.login-field {
+    -fx-background-color: #f8f9fc;
+    -fx-border-color: #e1e5eb;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 12 15;
+    -fx-font-size: 14px;
+    -fx-prompt-text-fill: #a0aec0;
+}
+
+.login-field:focused {
+    -fx-border-color: #667eea;
+    -fx-background-color: white;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 8, 0, 0, 0);
+}
+
+.login-button {
+    -fx-background-color: linear-gradient(to right, #667eea, #764ba2);
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 14 40;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.4), 8, 0, 0, 3);
+}
+
+.login-button:hover {
+    -fx-background-color: linear-gradient(to right, #5a6fd6, #6a4190);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.6), 12, 0, 0, 4);
+}
+
+.login-button:pressed {
+    -fx-background-color: linear-gradient(to right, #4a5fc6, #5a3180);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.3), 4, 0, 0, 1);
+}
+
+.login-button:disabled {
+    -fx-background-color: #bdc3c7;
+    -fx-effect: none;
+}
+
+/* 状态标签 */
+.status-label {
+    -fx-font-size: 13px;
+    -fx-padding: 8 0;
+    -fx-font-weight: bold;
+}
+
+.status-error {
+    -fx-text-fill: #e74c3c;
+}
+
+.status-success {
+    -fx-text-fill: #27ae60;
+}
+
+.status-info {
+    -fx-text-fill: #3498db;
+}
+
+.hint-label {
+    -fx-text-fill: #95a5a6;
+    -fx-font-size: 12px;
+    -fx-font-style: italic;
+}
+
+/* 超链接 */
+.link {
+    -fx-text-fill: #667eea;
+    -fx-font-size: 13px;
+    -fx-underline: false;
+}
+
+.link:hover {
+    -fx-text-fill: #5a6fd6;
+    -fx-underline: true;
+}
+
+/* ========== 主控制台 Layout ========== */
+.dashboard-view {
+    -fx-background-color: #f0f2f5;
+}
+
+/* 侧边栏 */
+.sidebar {
+    -fx-background-color: #2c3e50;
+    -fx-min-width: 250px;
+    -fx-pref-width: 250px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 10, 0, 0, 0);
+}
+
+.sidebar-header {
+    -fx-padding: 25 20;
+    -fx-alignment: center-left;
+    -fx-background-color: rgba(0, 0, 0, 0.1);
+}
+
+.app-logo-text {
+    -fx-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #bdc3c7;
+    -fx-font-size: 14px;
+    -fx-alignment: center-left;
+    -fx-padding: 12 25;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+    -fx-border-width: 0 0 0 4;
+}
+
+.nav-button:hover {
+    -fx-text-fill: white;
+    -fx-background-color: rgba(255, 255, 255, 0.05);
+}
+
+.nav-button.active {
+    -fx-background-color: rgba(102, 126, 234, 0.15);
+    -fx-text-fill: #667eea;
+    -fx-border-color: #667eea;
+    -fx-font-weight: bold;
+}
+
+.user-profile {
+    -fx-padding: 20;
+    -fx-background-color: rgba(0, 0, 0, 0.2);
+    -fx-alignment: center-left;
+}
+
+.user-name {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+.user-role {
+    -fx-text-fill: #bdc3c7;
+    -fx-font-size: 12px;
+}
+
+/* 顶部栏 */
+.top-bar {
+    -fx-background-color: white;
+    -fx-padding: 15 25;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 5, 0, 0, 1);
+    -fx-alignment: center-left;
+}
+
+.page-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+/* 内容区域 */
+.content-area {
+    -fx-padding: 25;
+}
+
+/* 仪表盘卡片 */
+.stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 8, 0, 0, 2);
+    -fx-padding: 20;
+    -fx-min-width: 200;
+}
+
+.stat-value {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.stat-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #7f8c8d;
+}
+
+.stat-icon-container {
+    -fx-background-radius: 50;
+    -fx-min-width: 48;
+    -fx-min-height: 48;
+    -fx-alignment: center;
+}
+
+/* 操作按钮 */
+.action-button {
+    -fx-background-color: linear-gradient(to right, #667eea, #764ba2);
+    -fx-text-fill: white;
+    -fx-padding: 8 20;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+
+.action-button:hover {
+    -fx-background-color: linear-gradient(to right, #5a6fd6, #6a4190);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.4), 8, 0, 0, 2);
+}
+
+.toolbar-button {
+    -fx-background-color: white;
+    -fx-text-fill: #2c3e50;
+    -fx-border-color: #dfe6e9;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 15;
+    -fx-cursor: hand;
+}
+
+.toolbar-button:hover {
+    -fx-background-color: #f8f9fa;
+    -fx-border-color: #b2bec3;
+}
+
+/* 表格样式 */
+.paper-table {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 8, 0, 0, 2);
+}
+
+.paper-table .column-header {
+    -fx-background-color: #f8f9fc;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4a5568;
+    -fx-padding: 12 10;
+    -fx-border-color: transparent transparent #e1e5eb transparent;
+}
+
+.paper-table .column-header-background {
+    -fx-background-color: #f8f9fc;
+    -fx-background-radius: 12 12 0 0;
+}
+
+.paper-table .table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #f0f2f5 transparent;
+    -fx-padding: 8 0;
+    -fx-cell-size: 50px;
+}
+
+.paper-table .table-row-cell:hover {
+    -fx-background-color: #f8f9fc;
+}
+
+.paper-table .table-row-cell:selected {
+    -fx-background-color: #e8f4fd;
+}
+
+/* 操作按钮 */
+.table-action-btn {
+    -fx-background-color: transparent;
+    -fx-padding: 5;
+    -fx-cursor: hand;
+    -fx-border-color: #dfe6e9;
+    -fx-border-radius: 4;
+}
+
+.table-action-btn:hover {
+    -fx-background-color: #f1f2f6;
+    -fx-border-color: #b2bec3;
+}
+
+.approve-btn {
+    -fx-text-fill: #27ae60;
+}
+
+.reject-btn {
+    -fx-text-fill: #e74c3c;
+}
+
+.view-btn {
+    -fx-text-fill: #3498db;
+}
+
+/* 底部状态栏 */
+.footer {
+    -fx-background-color: white;
+    -fx-border-color: #e1e5eb;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 8 20;
+}
+
+.footer-status {
+    -fx-text-fill: #95a5a6;
+    -fx-font-size: 12px;
+}
+
+/* 搜索框 */
+.search-field {
+    -fx-background-color: white;
+    -fx-border-color: #dfe6e9;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-padding: 8 15;
+    -fx-min-width: 250px;
+}
+
+.search-field:focused {
+    -fx-border-color: #667eea;
+}
+
+/* 徽章 */
+.status-badge {
+    -fx-padding: 4 12;
+    -fx-background-radius: 15;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+}

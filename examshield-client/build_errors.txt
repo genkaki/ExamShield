@@ -1,0 +1,48 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.genkaki:examshield-client >--------------------
+[INFO] Building ExamShield Client 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] 6 problems were encountered while building the effective model for org.openjfx:javafx-controls:jar:17.0.9 during dependency collection step for project (use -X to see details)
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ examshield-client ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ examshield-client ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 17 source files with javac [debug target 17] to target\classes
+[INFO] /E:/skd_work/Java_work/genkaki_____data/ExamShield/examshield-client/src/main/java/com/genkaki/examshield/client/view/DashboardView.java: E:\skd_work\Java_work\genkaki_____data\ExamShield\examshield-client\src\main\java\com\genkaki\examshield\client\view\DashboardView.java使用了未经检查或不安全的操作。
+[INFO] /E:/skd_work/Java_work/genkaki_____data/ExamShield/examshield-client/src/main/java/com/genkaki/examshield/client/view/DashboardView.java: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+[INFO] -------------------------------------------------------------
+[WARNING] COMPILATION WARNING : 
+[INFO] -------------------------------------------------------------
+[WARNING] 未与 -source 17 一起设置系统模块路径
+[INFO] 1 warning
+[INFO] -------------------------------------------------------------
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /E:/skd_work/Java_work/genkaki_____data/ExamShield/examshield-client/src/main/java/com/genkaki/examshield/client/view/SecureDocumentViewer.java:[210,46] 找不到符号
+  符号:   方法 load(java.io.ByteArrayInputStream)
+  位置: 类 org.apache.pdfbox.pdmodel.PDDocument
+[INFO] 1 error
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.520 s
+[INFO] Finished at: 2025-12-16T22:16:06+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project examshield-client: Compilation failure
+[ERROR] /E:/skd_work/Java_work/genkaki_____data/ExamShield/examshield-client/src/main/java/com/genkaki/examshield/client/view/SecureDocumentViewer.java:[210,46] 找不到符号
+[ERROR]   符号:   方法 load(java.io.ByteArrayInputStream)
+[ERROR]   位置: 类 org.apache.pdfbox.pdmodel.PDDocument
+[ERROR] 
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
